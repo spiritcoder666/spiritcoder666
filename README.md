@@ -61,7 +61,8 @@
 <a href="https://github.com/k2-fsa"><img src="https://github.com/k2-fsa.png" width="52" alt="k2-fsa"/></a>&nbsp;&nbsp;
 <a href="https://github.com/OHF-Voice"><img src="https://github.com/OHF-Voice.png" width="52" alt="Open Home Foundation"/></a>&nbsp;&nbsp;
 <a href="https://github.com/pipecat-ai"><img src="https://github.com/pipecat-ai.png" width="52" alt="Pipecat"/></a>&nbsp;&nbsp;
-<a href="https://github.com/KoljaB"><img src="https://github.com/KoljaB.png" width="52" alt="KoljaB"/></a>
+<a href="https://github.com/KoljaB"><img src="https://github.com/KoljaB.png" width="52" alt="KoljaB"/></a>&nbsp;&nbsp;
+<a href="https://github.com/wikimedia"><img src="https://github.com/wikimedia.png" width="52" alt="Wikimedia"/></a>
 </p>
 
 <p align="center">
@@ -73,6 +74,7 @@
 |:--|:--|:--|
 | **sherpa-onnx** (k2-fsa) | [#4477](https://github.com/k2-fsa/sherpa-onnx/pull/4477) · [#4508](https://github.com/k2-fsa/sherpa-onnx/pull/4508) | the HarmonyOS VAD loader checks its config before loading · the Swift API builds again after the FireRedVAD header change |
 | **wyoming-faster-whisper** (Open Home Foundation) | [#176](https://github.com/OHF-Voice/wyoming-faster-whisper/pull/176) | transformers Whisper runs in float16 on Apple Silicon (MPS), and it's documented |
+| **sentencex** (Wikimedia) | [#94](https://github.com/wikimedia/sentencex/pull/94) | short forms in Indian scripts (रु., డా., ரூ.) no longer cut a sentence in two, so Pipecat voice agents speak an amount or a name in the same sentence; Tamil vowel signs fixed |
 | **sherpa-onnx** · in review | [#4495](https://github.com/k2-fsa/sherpa-onnx/pull/4495) – [#4505](https://github.com/k2-fsa/sherpa-onnx/pull/4505) (10 PRs) | every other HarmonyOS loader checks its config first; review fixes for in-memory hotwords and keywords, and BPE vocab only where it's used |
 | **Pipecat** · in review | [#7304](https://github.com/pipecat-ai/pipecat/pull/7304) | Pillow is imported lazily, so audio-only pipelines don't need it |
 | **RealtimeSTT** · in review | [#348](https://github.com/KoljaB/RealtimeSTT/pull/348) | punctuation splitting works for non-English text |
