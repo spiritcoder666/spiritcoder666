@@ -27,9 +27,9 @@
     .name { font: 800 64px 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; letter-spacing: -1px; }
     .role { font: 600 22px 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; fill: #E9E7FF; }
     .meta { font: 500 15px ui-monospace, 'SF Mono', Menlo, Consolas, monospace; fill: #9C97C9; }
-    .hi { font: 700 18px 'Segoe UI', 'Nirmala UI', 'Noto Sans', Arial, sans-serif; fill: #C4B5FD; opacity: 0; animation: hello 12s infinite; }
-    .h2 { animation-delay: 3s; } .h3 { animation-delay: 6s; } .h4 { animation-delay: 9s; }
-    @keyframes hello { 0% { opacity: 0; transform: translateY(6px); } 4%, 21% { opacity: 1; transform: translateY(0); } 25%, 100% { opacity: 0; transform: translateY(-6px); } }
+    .hi { font: 700 18px 'Segoe UI', 'Nirmala UI', 'Noto Sans', Arial, sans-serif; fill: #C4B5FD; opacity: 0; animation: hello 9s infinite; }
+    .h2 { animation-delay: 3s; } .h3 { animation-delay: 6s; }
+    @keyframes hello { 0% { opacity: 0; transform: translateY(6px); } 5%, 28% { opacity: 1; transform: translateY(0); } 33%, 100% { opacity: 0; transform: translateY(-6px); } }
     .wave rect { fill: url(#bar); transform-box: fill-box; transform-origin: center; animation: eq 1.4s ease-in-out infinite; }
     @keyframes eq { 0%, 100% { transform: scaleY(0.25); } 50% { transform: scaleY(1); } }
     .fade { opacity: 0; animation: up .9s ease-out forwards; }
@@ -53,13 +53,12 @@
         <text class="hi h1" x="0" y="78">👋 Hello, I'm</text>
         <text class="hi h2" x="0" y="78">👋 नमस्ते, मैं हूँ</text>
         <text class="hi h3" x="0" y="78">👋 నమస్తే, నేను</text>
-        <text class="hi h4" x="0" y="78">👋 வணக்கம், நான்</text>
       </g>
       <text class="name fade d1" x="-3" y="148" fill="url(#name)">Rohit Mehta</text>
       <text class="role fade d2" x="0" y="190">AI Engineer · Voice agents · Multi-agent systems · Multilingual RAG</text>
       <g class="fade d3">
         <circle class="dot" cx="6" cy="225" r="5" fill="#22D3EE"/>
-        <text class="meta" x="20" y="230">Pilloo AI · Hyderabad, India · English · తెలుగు · हिन्दी · தமிழ்</text>
+        <text class="meta" x="20" y="230">Pilloo AI · Hyderabad, India · speaks English · हिन्दी · తెలుగు (a little)</text>
       </g>
     </g>
 

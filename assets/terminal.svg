@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 372" width="600" height="372" role="img" aria-label="rohit@voice-lab terminal. Role: Junior AI Engineer at Pilloo AI, Hyderabad. Focus: real-time voice AI, multi-agent LLM systems, multilingual RAG. Voice: Pipecat, Gemini Live, LiveKit, Sarvam AI, Twilio and Plivo SIP. Agents: Google ADK, LangChain, MCP servers. RAG: BGE-M3, Qdrant, FAISS, Vertex AI. Backend: FastAPI, Redis, MySQL, AWS. Languages: English, Telugu, Hindi, Tamil. Education: B.E. CSE Chandigarh University, AI minor IIT Ropar.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 372" width="600" height="372" role="img" aria-label="rohit@voice-lab terminal. Role: Junior AI Engineer at Pilloo AI, Hyderabad. Focus: real-time voice AI, multi-agent LLM systems, multilingual RAG. Voice: Pipecat, Gemini Live, LiveKit, Sarvam AI, Twilio and Plivo SIP. Agents: Google ADK, LangChain, MCP servers. RAG: BGE-M3, Qdrant, FAISS, Vertex AI. Backend: FastAPI, Redis, MySQL, AWS. Speaks English, Hindi and a little Telugu. Education: B.E. CSE Chandigarh University, AI minor IIT Ropar.">
   <defs>
     <linearGradient id="art" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#F472B6"/>
@@ -47,7 +47,7 @@
     <text class="ln" x="0" y="228" style="animation-delay:1.4s"><tspan class="k">Agents</tspan><tspan class="v" x="74">Google ADK · LangChain · MCP</tspan></text>
     <text class="ln" x="0" y="250" style="animation-delay:1.6s"><tspan class="k">RAG</tspan><tspan class="v" x="74">BGE-M3 · Qdrant · FAISS · Vertex</tspan></text>
     <text class="ln" x="0" y="272" style="animation-delay:1.8s"><tspan class="k">Backend</tspan><tspan class="v" x="74">FastAPI · Redis · MySQL · AWS</tspan></text>
-    <text class="ln" x="0" y="294" style="animation-delay:2.0s"><tspan class="k">Speaks</tspan><tspan class="v" x="74">EN · తెలుగు · हिन्दी · தமிழ்</tspan></text>
+    <text class="ln" x="0" y="294" style="animation-delay:2.0s"><tspan class="k">Speaks</tspan><tspan class="v" x="74">English · हिन्दी · తెలుగు (a little)</tspan></text>
     <text class="ln" x="0" y="316" style="animation-delay:2.2s"><tspan class="k">Edu</tspan><tspan class="v" x="74">B.E. CSE, CU · AI minor, IIT Ropar</tspan></text>
     <g transform="translate(0,330)"><g class="ln" style="animation-delay:2.4s">
       <rect width="22" height="12" fill="#22D3EE"/><rect x="24" width="22" height="12" fill="#38BDF8"/><rect x="48" width="22" height="12" fill="#818CF8"/>
