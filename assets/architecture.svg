@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-label="Architecture of my production voice agents. A caller connects over Plivo or Twilio SIP telephony to a Pipecat pipeline with Silero VAD, Gemini Live speech-to-speech and Gemini tool calling, driven by a shared prompt template under 1,000 tokens. Stateless real-time workers with Redis call context scale to 50+ concurrent calls. A multi-agent orchestrator queues outbound calls through a queue-only boundary. After the call, the recording goes to Gemini post-call analysis with a compact JSON schema, and outcomes land in FastAPI and MySQL.">
+  <defs>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7C77B0"/>
+    </marker>
+  </defs>
+  <style>
+    .box { fill: #110E26; stroke-width: 1.5; }
+    .cy { stroke: #22D3EE; } .vi { stroke: #A78BFA; } .pk { stroke: #F472B6; } .mu { stroke: #2A2550; }
+    .t { font: 700 15px 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; fill: #F4F2FF; }
+    .s { font: 500 12px ui-monospace, 'SF Mono', Menlo, Consolas, monospace; fill: #A9A4D6; }
+    .k { font: 600 11px ui-monospace, 'SF Mono', Menlo, Consolas, monospace; fill: #7C77B0; letter-spacing: 1.5px; }
+    .w { stroke: #4B4580; stroke-width: 2; fill: none; }
+    .flow { stroke-dasharray: 6 8; animation: dash 1.2s linear infinite; }
+    @keyframes dash { to { stroke-dashoffset: -28; } }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { stroke-opacity: .55; } 50% { stroke-opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect x="1" y="1" width="1198" height="468" rx="22" fill="#0B0A1A" stroke="#2A2550"/>
+  <rect x="24" y="0" width="1152" height="3" rx="1.5" fill="url(#hdr)"/>
+
+  <text class="k" x="30" y="40">REAL-TIME PATH</text>
+  <text class="k" x="30" y="210">SCALE &amp; ORCHESTRATION</text>
+  <text class="k" x="30" y="330">AFTER THE CALL</text>
+
+  <!-- wires -->
+  <path id="p1" class="w flow" d="M180 100 H218" marker-end="url(#ar)"/>
+  <path id="p2" class="w flow" d="M400 100 H438" marker-end="url(#ar)"/>
+  <path id="p3" class="w flow" d="M980 100 H942" marker-end="url(#ar)"/>
+  <path id="p4" class="w flow" d="M830 228 V172" marker-end="url(#ar)"/>
+  <path class="w" d="M560 228 V172" stroke-dasharray="3 5"/>
+  <path id="p5" class="w flow" d="M310 228 V142" marker-end="url(#ar)"/>
+  <path id="p6" class="w flow" d="M440 150 H420 V385 H438" marker-end="url(#ar)"/>
+  <path id="p7" class="w flow" d="M640 385 H678" marker-end="url(#ar)"/>
+  <path id="p8" class="w flow" d="M940 385 H978" marker-end="url(#ar)"/>
+  <text class="s" x="318" y="192">queue-only</text>
+  <text class="s" x="568" y="205">hosts</text>
+
+  <!-- travelling packets -->
+  <circle r="4.5" fill="#22D3EE"><animateMotion dur="1.6s" repeatCount="indefinite" path="M180 100 H218"/></circle>
+  <circle r="4.5" fill="#22D3EE"><animateMotion dur="1.6s" begin=".4s" repeatCount="indefinite" path="M400 100 H438"/></circle>
+  <circle r="4.5" fill="#F472B6"><animateMotion dur="3.2s" repeatCount="indefinite" path="M440 150 H420 V385 H438"/></circle>
+  <circle r="4.5" fill="#F472B6"><animateMotion dur="1.6s" begin="1s" repeatCount="indefinite" path="M640 385 H678"/></circle>
+  <circle r="4.5" fill="#F472B6"><animateMotion dur="1.6s" begin="1.4s" repeatCount="indefinite" path="M940 385 H978"/></circle>
+  <circle r="4.5" fill="#A78BFA"><animateMotion dur="2s" repeatCount="indefinite" path="M310 228 V142"/></circle>
+
+  <!-- row 1 -->
+  <rect class="box cy" x="30" y="60" width="150" height="80" rx="14"/>
+  <text class="t" x="105" y="95" text-anchor="middle">📞 Caller</text>
+  <text class="s" x="105" y="117" text-anchor="middle">customer · parent</text>
+
+  <rect class="box cy" x="220" y="60" width="180" height="80" rx="14"/>
+  <text class="t" x="310" y="95" text-anchor="middle">Telephony</text>
+  <text class="s" x="310" y="117" text-anchor="middle">Plivo · Twilio SIP</text>
+
+  <rect class="box vi pulse" x="440" y="30" width="500" height="140" rx="16"/>
+  <text class="t" x="460" y="56">Pipecat pipeline</text>
+  <text class="s" x="604" y="56">one worker per call</text>
+  <rect x="460" y="74" width="120" height="70" rx="12" fill="#1A1538" stroke="#22D3EE" stroke-opacity=".6"/>
+  <text class="t" x="520" y="104" text-anchor="middle">Silero VAD</text>
+  <text class="s" x="520" y="124" text-anchor="middle">turn-taking</text>
+  <rect x="596" y="74" width="180" height="70" rx="12" fill="#1A1538" stroke="#A78BFA" stroke-opacity=".8"/>
+  <text class="t" x="686" y="104" text-anchor="middle">Gemini Live</text>
+  <text class="s" x="686" y="124" text-anchor="middle">speech-to-speech</text>
+  <rect x="792" y="74" width="132" height="70" rx="12" fill="#1A1538" stroke="#F472B6" stroke-opacity=".6"/>
+  <text class="t" x="858" y="104" text-anchor="middle">Tool calls</text>
+  <text class="s" x="858" y="124" text-anchor="middle">Gemini functions</text>
+  <path class="w" d="M580 109 H594" marker-end="url(#ar)"/>
+  <path class="w" d="M776 109 H790" marker-end="url(#ar)"/>
+
+  <rect class="box vi" x="980" y="60" width="190" height="80" rx="14"/>
+  <text class="t" x="1075" y="95" text-anchor="middle">Prompts</text>
+  <text class="s" x="1075" y="117" text-anchor="middle">shared · &lt;1k tokens</text>
+
+  <!-- row 2 -->
+  <rect class="box vi" x="30" y="228" width="370" height="72" rx="14"/>
+  <text class="t" x="50" y="258">🤖 Multi-agent orchestrator</text>
+  <text class="s" x="50" y="282">Pro → Flash sub-agents · saga · dry-run</text>
+
+  <rect class="box cy" x="440" y="228" width="250" height="72" rx="14"/>
+  <text class="t" x="460" y="258">Stateless workers × N</text>
+  <text class="s" x="460" y="282">50+ concurrent calls · ALB</text>
+
+  <rect class="box pk" x="720" y="228" width="220" height="72" rx="14"/>
+  <text class="t" x="740" y="258">Redis</text>
+  <text class="s" x="740" y="282">call context pre-stored</text>
+
+  <rect class="box mu" x="980" y="228" width="190" height="72" rx="14"/>
+  <text class="t" x="1000" y="258">🗣️ 4 languages</text>
+  <text class="s" x="1000" y="282">EN · TE · HI · TA</text>
+
+  <!-- row 3 -->
+  <rect class="box pk" x="440" y="350" width="200" height="72" rx="14"/>
+  <text class="t" x="460" y="380">Call recording</text>
+  <text class="s" x="460" y="404">full call audio</text>
+
+  <rect class="box pk" x="680" y="350" width="260" height="72" rx="14"/>
+  <text class="t" x="700" y="380">Post-call analysis</text>
+  <text class="s" x="700" y="404">Gemini · compact JSON schema</text>
+
+  <rect class="box cy" x="980" y="350" width="190" height="72" rx="14"/>
+  <text class="t" x="1000" y="380">FastAPI · MySQL</text>
+  <text class="s" x="1000" y="404">outcomes · dashboards</text>
+
+  <text class="s" x="600" y="452" text-anchor="middle" fill="#7C77B0">Outbound calls enter only through the orchestrator's queue; outcomes are extracted after the call.</text>
+</svg>

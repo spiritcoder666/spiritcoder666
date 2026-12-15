@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="presentation">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#22D3EE" stop-opacity="0.6"/>
+      <stop offset="0.5" stop-color="#A78BFA"/>
+      <stop offset="0.75" stop-color="#F472B6" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="comet">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.35" stop-color="#C4B5FD"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .bar { transform-box: fill-box; transform-origin: center; animation: eq 1.2s ease-in-out infinite; }
+    @keyframes eq { 0%, 100% { transform: scaleY(.3); } 50% { transform: scaleY(1); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="0" y="13" width="1200" height="2" fill="url(#g)"/>
+  <ellipse cx="0" cy="14" rx="40" ry="4" fill="url(#comet)">
+    <animate attributeName="cx" values="-60;1260" dur="4.5s" repeatCount="indefinite"/>
+  </ellipse>
+  <g fill="#A78BFA">
+    <rect x="572" y="2" width="4" height="24" rx="2" class="bar" fill="#22D3EE"/>
+    <rect x="582" y="2" width="4" height="24" rx="2" class="bar" style="animation-delay:-.2s"/>
+    <rect x="592" y="2" width="4" height="24" rx="2" class="bar" style="animation-delay:-.4s"/>
+    <rect x="602" y="2" width="4" height="24" rx="2" class="bar" style="animation-delay:-.6s"/>
+    <rect x="612" y="2" width="4" height="24" rx="2" class="bar" style="animation-delay:-.8s"/>
+    <rect x="622" y="2" width="4" height="24" rx="2" class="bar" fill="#F472B6" style="animation-delay:-1s"/>
+  </g>
+</svg>

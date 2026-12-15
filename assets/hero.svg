@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Rohit Mehta. AI Engineer: voice agents, multi-agent systems and multilingual RAG.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0A1A"/>
+      <stop offset="1" stop-color="#140F2E"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.35" stop-color="#A78BFA"/>
+      <stop offset="0.7" stop-color="#F472B6"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;0 0;-1 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F472B6"/>
+      <stop offset="0.5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+    <clipPath id="card"><rect width="1200" height="320" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .blob { animation: drift 14s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+    .b2 { animation-duration: 18s; animation-delay: -6s; }
+    .b3 { animation-duration: 22s; animation-delay: -11s; }
+    @keyframes drift { 0% { transform: translate(0,0) scale(1); } 50% { transform: translate(90px,-30px) scale(1.15); } 100% { transform: translate(-70px,25px) scale(0.9); } }
+    .name { font: 800 64px 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; letter-spacing: -1px; }
+    .role { font: 600 22px 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; fill: #E9E7FF; }
+    .meta { font: 500 15px ui-monospace, 'SF Mono', Menlo, Consolas, monospace; fill: #9C97C9; }
+    .hi { font: 700 18px 'Segoe UI', 'Nirmala UI', 'Noto Sans', Arial, sans-serif; fill: #C4B5FD; opacity: 0; animation: hello 12s infinite; }
+    .h2 { animation-delay: 3s; } .h3 { animation-delay: 6s; } .h4 { animation-delay: 9s; }
+    @keyframes hello { 0% { opacity: 0; transform: translateY(6px); } 4%, 21% { opacity: 1; transform: translateY(0); } 25%, 100% { opacity: 0; transform: translateY(-6px); } }
+    .wave rect { fill: url(#bar); transform-box: fill-box; transform-origin: center; animation: eq 1.4s ease-in-out infinite; }
+    @keyframes eq { 0%, 100% { transform: scaleY(0.25); } 50% { transform: scaleY(1); } }
+    .fade { opacity: 0; animation: up .9s ease-out forwards; }
+    .d1 { animation-delay: .15s; } .d2 { animation-delay: .35s; } .d3 { animation-delay: .55s; }
+    @keyframes up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    .dot { animation: blink 1.6s ease-in-out infinite; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .fade, .h1 { opacity: 1; } }
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <g filter="url(#blur)" opacity="0.55">
+      <ellipse class="blob" cx="230" cy="90" rx="220" ry="120" fill="#7C3AED"/>
+      <ellipse class="blob b2" cx="900" cy="230" rx="260" ry="120" fill="#0891B2"/>
+      <ellipse class="blob b3" cx="640" cy="40" rx="200" ry="90" fill="#DB2777"/>
+    </g>
+    <rect x="0.5" y="0.5" width="1199" height="319" rx="22" fill="none" stroke="#2A2550"/>
+
+    <g transform="translate(70,0)">
+      <g class="fade">
+        <text class="hi h1" x="0" y="78">👋 Hello, I'm</text>
+        <text class="hi h2" x="0" y="78">👋 नमस्ते, मैं हूँ</text>
+        <text class="hi h3" x="0" y="78">👋 నమస్తే, నేను</text>
+        <text class="hi h4" x="0" y="78">👋 வணக்கம், நான்</text>
+      </g>
+      <text class="name fade d1" x="-3" y="148" fill="url(#name)">Rohit Mehta</text>
+      <text class="role fade d2" x="0" y="190">AI Engineer · Voice agents · Multi-agent systems · Multilingual RAG</text>
+      <g class="fade d3">
+        <circle class="dot" cx="6" cy="225" r="5" fill="#22D3EE"/>
+        <text class="meta" x="20" y="230">Pilloo AI · Hyderabad, India · English · తెలుగు · हिन्दी · தமிழ்</text>
+      </g>
+    </g>
+
+    <g class="wave" transform="translate(70,262)">
+      <rect x="0" y="0" width="6" height="36" rx="3" style="animation-delay:-0.00s"/>
+      <rect x="12" y="0" width="6" height="36" rx="3" style="animation-delay:-0.12s"/>
+      <rect x="24" y="0" width="6" height="36" rx="3" style="animation-delay:-0.24s"/>
+      <rect x="36" y="0" width="6" height="36" rx="3" style="animation-delay:-0.36s"/>
+      <rect x="48" y="0" width="6" height="36" rx="3" style="animation-delay:-0.48s"/>
+      <rect x="60" y="0" width="6" height="36" rx="3" style="animation-delay:-0.60s"/>
+      <rect x="72" y="0" width="6" height="36" rx="3" style="animation-delay:-0.72s"/>
+      <rect x="84" y="0" width="6" height="36" rx="3" style="animation-delay:-0.84s"/>
+      <rect x="96" y="0" width="6" height="36" rx="3" style="animation-delay:-0.96s"/>
+      <rect x="108" y="0" width="6" height="36" rx="3" style="animation-delay:-1.08s"/>
+      <rect x="120" y="0" width="6" height="36" rx="3" style="animation-delay:-1.20s"/>
+      <rect x="132" y="0" width="6" height="36" rx="3" style="animation-delay:-1.32s"/>
+      <rect x="144" y="0" width="6" height="36" rx="3" style="animation-delay:-0.30s"/>
+      <rect x="156" y="0" width="6" height="36" rx="3" style="animation-delay:-0.70s"/>
+      <rect x="168" y="0" width="6" height="36" rx="3" style="animation-delay:-1.10s"/>
+      <rect x="180" y="0" width="6" height="36" rx="3" style="animation-delay:-0.20s"/>
+      <rect x="192" y="0" width="6" height="36" rx="3" style="animation-delay:-0.90s"/>
+      <rect x="204" y="0" width="6" height="36" rx="3" style="animation-delay:-0.50s"/>
+      <rect x="216" y="0" width="6" height="36" rx="3" style="animation-delay:-1.25s"/>
+      <rect x="228" y="0" width="6" height="36" rx="3" style="animation-delay:-0.05s"/>
+    </g>
+
+    <g transform="translate(1030,160)">
+      <circle r="64" fill="none" stroke="#A78BFA" stroke-opacity="0.35" stroke-width="2">
+        <animate attributeName="r" values="44;92" dur="3s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.6;0" dur="3s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="64" fill="none" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="2">
+        <animate attributeName="r" values="44;92" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.6;0" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="44" fill="url(#bar)" opacity="0.9"/>
+      <g fill="#0B0A1A">
+        <rect x="-10" y="-24" width="20" height="32" rx="10"/>
+        <path d="M-17 -2 a17 17 0 0 0 34 0" fill="none" stroke="#0B0A1A" stroke-width="4" stroke-linecap="round"/>
+        <rect x="-2" y="15" width="4" height="10" rx="2"/>
+      </g>
+    </g>
+  </g>
+</svg>
