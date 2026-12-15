@@ -160,7 +160,11 @@ I build **real-time voice agents for Indian languages**, and I keep asking one q
 <h3>🕒 Recently pushed</h3>
 <!-- recent_pushes starts -->
 
-_Updates automatically every day from my public repos._
+- [CA-Agent-](https://github.com/spiritcoder666/CA-Agent-) · 2026-03-24
+- [ai-assignment](https://github.com/spiritcoder666/ai-assignment) — Python · 2026-01-06
+- [BookXpert-Assignment](https://github.com/spiritcoder666/BookXpert-Assignment) — Jupyter Notebook · 2025-12-03
+- [stackoverflow-learning-hub](https://github.com/spiritcoder666/stackoverflow-learning-hub) — Python · 2025-11-12
+- [Restaurant_Recommender](https://github.com/spiritcoder666/Restaurant_Recommender) — Jupyter Notebook · 2025-09-22
 
 <!-- recent_pushes ends -->
 
