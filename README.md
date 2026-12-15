@@ -42,7 +42,7 @@
 <td width="33%" valign="top" align="center">
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Toolbox.png" width="56" alt=""/>
 <h3>Fixes that land<br>upstream</h3>
-<p align="left">Merged fixes in <a href="https://github.com/k2-fsa/sherpa-onnx">sherpa-onnx</a> and <a href="https://github.com/OHF-Voice/wyoming-faster-whisper">wyoming-faster-whisper</a>, with more in review at sherpa-onnx, <a href="https://github.com/pipecat-ai/pipecat">Pipecat</a> and RealtimeSTT. Every fix is <b>tested before the PR</b>, and review feedback gets fixed in the same PR.</p>
+<p align="left">Merged fixes in <a href="https://github.com/k2-fsa/sherpa-onnx">sherpa-onnx</a> and <a href="https://github.com/OHF-Voice/wyoming-faster-whisper">wyoming-faster-whisper</a>, with more in review at <a href="https://github.com/pipecat-ai/pipecat">Pipecat</a> and RealtimeSTT. Every fix is <b>tested before the PR</b>, and review feedback gets fixed in the same PR.</p>
 </td>
 </tr>
 </table>
@@ -72,10 +72,9 @@
 
 | Project | PR | What it fixed |
 |:--|:--|:--|
-| **sherpa-onnx** (k2-fsa) | [#4477](https://github.com/k2-fsa/sherpa-onnx/pull/4477) · [#4508](https://github.com/k2-fsa/sherpa-onnx/pull/4508) | the HarmonyOS VAD loader checks its config before loading · the Swift API builds again after the FireRedVAD header change |
+| **sherpa-onnx** (k2-fsa) | [#4477](https://github.com/k2-fsa/sherpa-onnx/pull/4477) · [#4495](https://github.com/k2-fsa/sherpa-onnx/pull/4495) – [#4505](https://github.com/k2-fsa/sherpa-onnx/pull/4505) · [#4508](https://github.com/k2-fsa/sherpa-onnx/pull/4508) (12 PRs) | every HarmonyOS loader (VAD, ASR, TTS, keyword spotting, speaker ID, diarization, punctuation, denoisers) checks its config before loading, with review fixes for in-memory hotwords and keywords, and BPE vocab only where it's used · the Swift API builds again after the FireRedVAD header change |
 | **wyoming-faster-whisper** (Open Home Foundation) | [#176](https://github.com/OHF-Voice/wyoming-faster-whisper/pull/176) | transformers Whisper runs in float16 on Apple Silicon (MPS), and it's documented |
 | **sentencex** (Wikimedia) | [#94](https://github.com/wikimedia/sentencex/pull/94) | short forms in Indian scripts (रु., డా., ரூ.) no longer cut a sentence in two, so Pipecat voice agents speak an amount or a name in the same sentence; Tamil vowel signs fixed |
-| **sherpa-onnx** · in review | [#4495](https://github.com/k2-fsa/sherpa-onnx/pull/4495) – [#4505](https://github.com/k2-fsa/sherpa-onnx/pull/4505) (10 PRs) | every other HarmonyOS loader checks its config first; review fixes for in-memory hotwords and keywords, and BPE vocab only where it's used |
 | **Pipecat** · in review | [#7304](https://github.com/pipecat-ai/pipecat/pull/7304) | Pillow is imported lazily, so audio-only pipelines don't need it |
 | **RealtimeSTT** · in review | [#348](https://github.com/KoljaB/RealtimeSTT/pull/348) | punctuation splitting works for non-English text |
 
