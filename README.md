@@ -11,7 +11,7 @@
 <a href="mailto:mehtarohit322@gmail.com?subject=Role%20for%20Rohit%20Mehta"><img src="https://raw.githubusercontent.com/spiritcoder666/spiritcoder666/main/assets/open-to-work.svg" width="100%" alt="Open to work: AI Engineer, Voice AI Engineer and Agents / Applied AI roles."/></a>
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=A78BFA&center=true&vCenter=true&width=780&lines=%F0%9F%9F%A3%20Open%20to%20AI%20Engineer%20/%20Voice%20AI%20roles;%F0%9F%93%9E%2010%2B%20voice%20agents%20shipped%20to%20production;%F0%9F%97%A3%EF%B8%8F%20English%20%C2%B7%20Telugu%20%C2%B7%20Hindi%20%C2%B7%20Tamil;%F0%9F%A4%96%20Multi-agent%20orchestrator%20with%20saga%20rollback;%E2%9A%A1%20Built%20for%2050%2B%20concurrent%20calls;%F0%9F%94%A7%20Merged%20fixes%20in%20sherpa-onnx%20and%20Whisper" alt="Open to AI Engineer and Voice AI roles; 10+ voice agents in production; English, Telugu, Hindi, Tamil; multi-agent orchestrator; 50+ concurrent calls; merged open-source fixes"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=A78BFA&center=true&vCenter=true&width=780&lines=%F0%9F%9F%A3%20Open%20to%20AI%20Engineer%20/%20Voice%20AI%20roles;%F0%9F%93%9E%2010%2B%20voice%20agents%20shipped%20to%20production;%F0%9F%97%A3%EF%B8%8F%20Voice%20agents%20in%20English%2C%20Telugu%2C%20Hindi%2C%20Tamil;%F0%9F%A4%96%20Multi-agent%20orchestrator%20with%20saga%20rollback;%E2%9A%A1%20Built%20for%2050%2B%20concurrent%20calls;%F0%9F%94%A7%20Merged%20fixes%20in%20sherpa-onnx%20and%20Whisper" alt="Open to AI Engineer and Voice AI roles; 10+ voice agents in production; voice agents in 4 Indian languages; multi-agent orchestrator; 50+ concurrent calls; merged open-source fixes"/>
 </div>
 
 <p align="center">
@@ -25,23 +25,23 @@
 
 <img src="https://raw.githubusercontent.com/spiritcoder666/spiritcoder666/main/assets/achievements.svg" width="100%" alt="10+ voice agents in production; 4 languages; 50+ concurrent calls; under 800 ms voice latency; Rs 1.5 lakh saved a year; ledger API 40% faster."/>
 
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" width="34" alt=""/> Why hire me</h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="34" alt=""/> Why hire me</h2>
 
 <table align="center" width="100%">
 <tr>
 <td width="33%" valign="top" align="center">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Studio%20Microphone.png" width="56" alt=""/>
-<h3>I ship voice agents<br>to production</h3>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Telephone%20Receiver.png" width="56" alt=""/>
+<h3>Voice agents that<br>take real calls</h3>
 <p align="left"><b>10+ inbound and outbound voice agents</b> at Pilloo AI on Gemini Live, Pipecat and Twilio/Plivo SIP, in <b>English, Telugu, Hindi and Tamil</b>, including a due-collection agent that is live in the Pilloo app. Stateless real-time workers with Redis context handle <b>50+ concurrent calls</b>.</p>
 </td>
 <td width="33%" valign="top" align="center">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="56" alt=""/>
-<h3>I build agents<br>that can't misfire</h3>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Shield.png" width="56" alt=""/>
+<h3>Agents with<br>guardrails built in</h3>
 <p align="left">Architected Pilloo's <b>hierarchical multi-agent orchestrator</b>: a Gemini Pro orchestrator over stateless Flash sub-agents, with <b>saga rollback</b>, <b>dry-run guards</b>, a two-pass sub-agent loop and a <b>queue-only boundary</b>, so no outbound call fires unchecked.</p>
 </td>
 <td width="33%" valign="top" align="center">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="56" alt=""/>
-<h3>I fix the frameworks<br>I build on</h3>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Toolbox.png" width="56" alt=""/>
+<h3>Fixes that land<br>upstream</h3>
 <p align="left">Merged fixes in <a href="https://github.com/k2-fsa/sherpa-onnx">sherpa-onnx</a> and <a href="https://github.com/OHF-Voice/wyoming-faster-whisper">wyoming-faster-whisper</a>, with more in review at sherpa-onnx, <a href="https://github.com/pipecat-ai/pipecat">Pipecat</a> and RealtimeSTT. Every fix is <b>tested before the PR</b>, and review feedback gets fixed in the same PR.</p>
 </td>
 </tr>
@@ -55,7 +55,7 @@
 
 <img src="https://raw.githubusercontent.com/spiritcoder666/spiritcoder666/main/assets/divider.svg" width="100%" alt=""/>
 
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Check%20Mark%20Button.png" width="34" alt=""/> Proof of work: open source</h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Check%20Mark%20Button.png" width="34" alt=""/> Open-source contributions</h2>
 
 <p align="center">
 <a href="https://github.com/k2-fsa"><img src="https://github.com/k2-fsa.png" width="52" alt="k2-fsa"/></a>&nbsp;&nbsp;
@@ -85,7 +85,7 @@
 
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="30" alt=""/> About me</h2>
 
-I build **real-time voice agents for Indian languages**, and I keep asking one question: **what breaks when a real caller speaks Telugu, Hindi or Tamil on a phone line, and how do we fix it?**
+Most of my work happens on **live phone lines**: getting voice agents to hold a **natural conversation with Indian callers**, in the language they're comfortable with, without dropping the call or losing the context.
 
 - 🏢 **Now:** Junior AI Engineer at Pilloo AI, a voice-first billing and accounting platform for Indian MSMEs
 - 🌱 **Before:** AI Engineer Intern at Pilloo AI (subsidiary): a **sub-800 ms** multilingual inbound agent on WebRTC, LiveKit, Groq and Sarvam AI, and a ledger API **40% faster** than legacy
@@ -173,7 +173,7 @@ I build **real-time voice agents for Indian languages**, and I keep asking one q
 
 <h3>🖥️ rohit@voice-lab</h3>
 
-<img src="https://raw.githubusercontent.com/spiritcoder666/spiritcoder666/main/assets/terminal.svg" width="100%" alt="rohit@voice-lab: Junior AI Engineer at Pilloo AI; Pipecat, Gemini Live, LiveKit; Google ADK, LangChain, MCP; BGE-M3, Qdrant; FastAPI, Redis, MySQL, AWS; English, Telugu, Hindi, Tamil."/>
+<img src="https://raw.githubusercontent.com/spiritcoder666/spiritcoder666/main/assets/terminal.svg" width="100%" alt="rohit@voice-lab: Junior AI Engineer at Pilloo AI; Pipecat, Gemini Live, LiveKit; Google ADK, LangChain, MCP; BGE-M3, Qdrant; FastAPI, Redis, MySQL, AWS; speaks English, Hindi and a little Telugu."/>
 
 </td>
 </tr>
