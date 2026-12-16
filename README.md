@@ -62,7 +62,8 @@
 <a href="https://github.com/OHF-Voice"><img src="https://github.com/OHF-Voice.png" width="52" alt="Open Home Foundation"/></a>&nbsp;&nbsp;
 <a href="https://github.com/pipecat-ai"><img src="https://github.com/pipecat-ai.png" width="52" alt="Pipecat"/></a>&nbsp;&nbsp;
 <a href="https://github.com/KoljaB"><img src="https://github.com/KoljaB.png" width="52" alt="KoljaB"/></a>&nbsp;&nbsp;
-<a href="https://github.com/wikimedia"><img src="https://github.com/wikimedia.png" width="52" alt="Wikimedia"/></a>
+<a href="https://github.com/wikimedia"><img src="https://github.com/wikimedia.png" width="52" alt="Wikimedia"/></a>&nbsp;&nbsp;
+<a href="https://github.com/addyosmani"><img src="https://github.com/addyosmani.png" width="52" alt="Addy Osmani"/></a>
 </p>
 
 <p align="center">
@@ -77,6 +78,7 @@
 | **sentencex** (Wikimedia) | [#94](https://github.com/wikimedia/sentencex/pull/94) | short forms in Indian scripts (रु., డా., ரூ.) no longer cut a sentence in two, so Pipecat voice agents speak an amount or a name in the same sentence; Tamil vowel signs fixed |
 | **Pipecat** · in review | [#7304](https://github.com/pipecat-ai/pipecat/pull/7304) | Pillow is imported lazily, so audio-only pipelines don't need it |
 | **RealtimeSTT** · in review | [#348](https://github.com/KoljaB/RealtimeSTT/pull/348) | punctuation splitting works for non-English text |
+| **agent-skills** (Addy Osmani) · in review | [#867](https://github.com/addyosmani/agent-skills/pull/867) | the frontend skill's optimistic-update example refetches once the change settles, so the list matches the server again |
 
 <img src="https://raw.githubusercontent.com/spiritcoder666/spiritcoder666/main/assets/divider.svg" width="100%" alt=""/>
 
