@@ -163,11 +163,11 @@ Most of my work happens on **live phone lines**: getting voice agents to hold a 
 <h3>🕒 Recently pushed</h3>
 <!-- recent_pushes starts -->
 
+- [voice-agent-evals](https://github.com/spiritcoder666/voice-agent-evals) — Agent Skill that tests phone/voice AI agents with simulated callers (incl.… · 2026-12-17
 - [CA-Agent-](https://github.com/spiritcoder666/CA-Agent-) · 2026-03-24
 - [ai-assignment](https://github.com/spiritcoder666/ai-assignment) — Python · 2026-01-06
 - [BookXpert-Assignment](https://github.com/spiritcoder666/BookXpert-Assignment) — Jupyter Notebook · 2025-12-03
 - [stackoverflow-learning-hub](https://github.com/spiritcoder666/stackoverflow-learning-hub) — Python · 2025-11-12
-- [Restaurant_Recommender](https://github.com/spiritcoder666/Restaurant_Recommender) — Jupyter Notebook · 2025-09-22
 
 <!-- recent_pushes ends -->
 
