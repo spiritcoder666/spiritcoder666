@@ -60,6 +60,7 @@
 <p align="center">
 <a href="https://github.com/k2-fsa"><img src="https://github.com/k2-fsa.png" width="52" alt="k2-fsa"/></a>&nbsp;&nbsp;
 <a href="https://github.com/OHF-Voice"><img src="https://github.com/OHF-Voice.png" width="52" alt="Open Home Foundation"/></a>&nbsp;&nbsp;
+<a href="https://github.com/livekit"><img src="https://github.com/livekit.png" width="52" alt="LiveKit"/></a>&nbsp;&nbsp;
 <a href="https://github.com/pipecat-ai"><img src="https://github.com/pipecat-ai.png" width="52" alt="Pipecat"/></a>&nbsp;&nbsp;
 <a href="https://github.com/KoljaB"><img src="https://github.com/KoljaB.png" width="52" alt="KoljaB"/></a>&nbsp;&nbsp;
 <a href="https://github.com/wikimedia"><img src="https://github.com/wikimedia.png" width="52" alt="Wikimedia"/></a>&nbsp;&nbsp;
@@ -77,6 +78,7 @@
 | **wyoming-faster-whisper** (Open Home Foundation) | [#176](https://github.com/OHF-Voice/wyoming-faster-whisper/pull/176) | transformers Whisper runs in float16 on Apple Silicon (MPS), and it's documented |
 | **sentencex** (Wikimedia) | [#94](https://github.com/wikimedia/sentencex/pull/94) | short forms in Indian scripts (रु., డా., ரூ.) no longer cut a sentence in two, so Pipecat voice agents speak an amount or a name in the same sentence; Tamil vowel signs fixed |
 | **agent-skills** (Addy Osmani) | [#867](https://github.com/addyosmani/agent-skills/pull/867) | the frontend skill's optimistic-update example refetches once the change settles, so the list matches the server again |
+| **LiveKit Agents** · in review | [#9363](https://github.com/livekit/agents/pull/9363) · [#9364](https://github.com/livekit/agents/pull/9364) | Sarvam and Inworld text-to-speech stop retrying a rejected API key and report the real error (401/403) right away; rate limits and outages are still retried |
 | **Pipecat** · in review | [#7304](https://github.com/pipecat-ai/pipecat/pull/7304) | Pillow is imported lazily, so audio-only pipelines don't need it |
 | **RealtimeSTT** · in review | [#348](https://github.com/KoljaB/RealtimeSTT/pull/348) | punctuation splitting works for non-English text |
 | **agent-skills** (Addy Osmani) · in review | [#889](https://github.com/addyosmani/agent-skills/pull/889) · [#890](https://github.com/addyosmani/agent-skills/pull/890) · [#891](https://github.com/addyosmani/agent-skills/pull/891) | the pagination example no longer repeats or skips rows that share a timestamp · per-user API responses stay out of shared caches · retries of a declined charge get the decline back instead of an endless "in progress" |
